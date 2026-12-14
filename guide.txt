@@ -1,4 +1,3 @@
-Release Practice Guide
-Version 1.0
+Version 2.0
 
-This is the first version of the release practice guide.
+Additional topics have been included in this release.
