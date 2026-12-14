@@ -1,0 +1,4 @@
+Release Practice Guide
+Version 1.0
+
+This is the first version of the release practice guide.
